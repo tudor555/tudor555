@@ -1,14 +1,14 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Bumb Tudor
 ==================================================================================================================================
 
-IoT Developer & AI Automation Engineer @ Tech Stack Apps
+IoT Developer & AI Automation Engineer @ Life Value
 --------------------------------------------------------
 
 Creating smart IoT and automation-driven solutions to enhance systems, optimize workflows, and deliver real-world impact. Passionate about innovation, efficiency, and collaboration.
 
 * 🌍  I'm based in Oradea, Romania
 * ✉️  You can contact me at [bumbtudor03@gmail.com](mailto:bumbtudor03@gmail.com)
-* 🚀  I'm currently working on [Tech Stack Apps](http://techstackapps.com/)
+* 🚀  I'm currently working on [Life Value](http://lifevalue.com/)
 * ⚡  Energized by complex challenges and creative problem-solving.
 
 ### Skills
